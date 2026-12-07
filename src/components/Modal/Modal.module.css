@@ -1,0 +1,46 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  padding: 16px;
+  overflow-y: auto;
+  background: var(--color-overlay);
+}
+
+.modal {
+  position: relative;
+  width: 100%;
+  margin: auto;
+  padding: 56px 20px 32px;
+  background: var(--color-surface);
+  border-radius: var(--radius-xl);
+}
+
+.close {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  display: flex;
+  padding: 0;
+  color: var(--color-text);
+  background: none;
+  border: none;
+}
+
+.close:hover {
+  color: var(--color-primary);
+}
+
+@media (min-width: 768px) {
+  .modal {
+    padding: 64px;
+  }
+
+  .close {
+    top: 20px;
+    right: 20px;
+  }
+}

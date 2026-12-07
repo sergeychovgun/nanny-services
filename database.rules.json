@@ -1,0 +1,15 @@
+{
+  "rules": {
+    "babysitters": {
+      ".read": true,
+      ".write": false,
+      ".indexOn": ["name", "price_per_hour", "rating"]
+    },
+    "users": {
+      "$uid": {
+        ".read": "auth != null && auth.uid === $uid",
+        ".write": "auth != null && auth.uid === $uid"
+      }
+    }
+  }
+}
